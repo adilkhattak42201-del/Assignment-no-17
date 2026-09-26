@@ -1,0 +1,9 @@
+path: C:\Users\Adil\OneDrive\Desktop\class salyni\sylani all assigment fils\SMIT ASSIGMENT
+  17 (SMARTCLASS YOLO Detection)\dataset
+train: images/train
+val: images/val
+names:
+  0: mobile_phone
+  1: laptop
+  2: book
+  3: water_bottle
